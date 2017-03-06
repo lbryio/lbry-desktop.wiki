@@ -32,7 +32,7 @@ Give your token a name, like `lbry-app release` and make sure that `public_repo`
 
 [[/images/token2.png]]
 
-Click Generate Token at the bottom of the page.  Save the result somewhere and supply it to the release script when asked.
+Click Generate Token at the bottom of the page.  Save the result somewhere and supply it to the release script when asked. Or, set the environment variable `GH_TOKEN`.
 
 ### Errors
 
