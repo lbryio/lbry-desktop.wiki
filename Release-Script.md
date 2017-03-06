@@ -1,7 +1,7 @@
 ## Make a new release
 
 If this is the first time running the release script you'll need to
- 1. Generate a new personal access token
+ 1. [Generate a new personal access token](#generate-a-personal-access-token)
  1. Create a new virtualenv
     1. Install these [requirements](https://github.com/lbryio/lbry-app/blob/master/requirements.txt)
 
