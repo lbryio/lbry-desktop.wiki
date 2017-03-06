@@ -11,7 +11,7 @@ Then, the script can be like:
 
 ## What this does
 
- 1. Update each submodule to the most recent commit
+ 1. Update each submodule to the most recent commit on the default branch
  1. Bump the version on each submodule and apply a tag
  1. Update the changelogs
  1. Draft releases:
